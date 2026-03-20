@@ -1,0 +1,53 @@
+.navbar {
+  position: fixed;        /* 🔥 top pe fix */
+  top: 0;
+  left: 0;
+  width: 100%;            /* 🔥 full width */
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 15px 40px;
+  z-index: 1000;
+
+  /* 🔥 Glass effect */
+  backdrop-filter: blur(15px);
+  background: rgba(0, 0, 0, 0.4);
+
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  cursor: pointer;
+  color: white;
+}
+
+.nav-links {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.nav-links button {
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: none;
+
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.nav-links button:hover {
+  background: #3b82f6;
+}
+
+.user {
+  color: #ddd;
+  font-size: 14px;
+}
